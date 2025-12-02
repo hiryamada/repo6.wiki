@@ -1,2 +1,2 @@
 Welcome to the repo6 wiki!
-[[new page1]]
+～～機能について詳しくは**このページ**を参照してください。[[new page1]]
